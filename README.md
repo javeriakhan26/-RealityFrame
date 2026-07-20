@@ -36,3 +36,5 @@ python main.py
 ## 💡 Use Case
 
 During online meetings, use Focus Mode to keep only yourself visible while hiding everything else — no more people walking behind you!
+## 👤 Author
+Javeria Khan — [GitHub](https://github.com/javeriakhan26)
